@@ -941,3 +941,57 @@ showHeroes();
 
 </body>
 </html>
+
+const heroes = [
+    { name: "Anti-Mage", role: "Carry", image: "antimage" },
+    { name: "Axe", role: "Offlane", image: "axe" },
+    { name: "Crystal Maiden", role: "Hard Support", image: "crystal_maiden" },
+    { name: "Invoker", role: "Mid", image: "invoker" },
+    { name: "Juggernaut", role: "Carry", image: "juggernaut" },
+    { name: "Pudge", role: "Offlane", image: "pudge" },
+    { name: "Phantom Assassin", role: "Carry", image: "phantom_assassin" },
+    { name: "Shadow Fiend", role: "Mid", image: "nevermore" },
+    { name: "Lion", role: "Hard Support", image: "lion" },
+    { name: "Sniper", role: "Carry", image: "sniper" },
+    { name: "Earthshaker", role: "Support", image: "earthshaker" },
+    { name: "Lina", role: "Mid", image: "lina" },
+    { name: "Sven", role: "Carry", image: "sven" },
+    { name: "Drow Ranger", role: "Carry", image: "drow_ranger" },
+    { name: "Witch Doctor", role: "Hard Support", image: "witch_doctor" },
+
+    { name: "Abaddon", role: "Support", image: "abaddon" },
+    { name: "Alchemist", role: "Carry", image: "alchemist" },
+    { name: "Ancient Apparition", role: "Hard Support", image: "ancient_apparition" },
+    { name: "Bane", role: "Hard Support", image: "bane" },
+    { name: "Batrider", role: "Offlane", image: "batrider" },
+    { name: "Bloodseeker", role: "Carry", image: "bloodseeker" },
+    { name: "Bounty Hunter", role: "Support", image: "bounty_hunter" },
+    { name: "Brewmaster", role: "Offlane", image: "brewmaster" },
+    { name: "Bristleback", role: "Offlane", image: "bristleback" },
+    { name: "Broodmother", role: "Offlane", image: "broodmother" },
+    { name: "Centaur Warrunner", role: "Offlane", image: "centaur" },
+    { name: "Chaos Knight", role: "Carry", image: "chaos_knight" },
+    { name: "Clinkz", role: "Carry", image: "clinkz" },
+    { name: "Clockwerk", role: "Support", image: "rattletrap" },
+    { name: "Dark Seer", role: "Offlane", image: "dark_seer" },
+    { name: "Dazzle", role: "Hard Support", image: "dazzle" },
+    { name: "Death Prophet", role: "Mid", image: "death_prophet" },
+    { name: "Disruptor", role: "Hard Support", image: "disruptor" },
+    { name: "Dragon Knight", role: "Mid", image: "dragon_knight" },
+    { name: "Ember Spirit", role: "Mid", image: "ember_spirit" },
+    { name: "Faceless Void", role: "Carry", image: "faceless_void" },
+    { name: "Gyrocopter", role: "Carry", image: "gyrocopter" },
+    { name: "Huskar", role: "Mid", image: "huskar" },
+    { name: "Jakiro", role: "Hard Support", image: "jakiro" },
+    { name: "Kunkka", role: "Mid", image: "kunkka" },
+    { name: "Lich", role: "Hard Support", image: "lich" }
+];
+
+<div class="filters">
+    <button class="filter active" data-role="all">ALL HEROES</button>
+    <button class="filter" data-role="Carry">CARRY</button>
+    <button class="filter" data-role="Mid">MID</button>
+    <button class="filter" data-role="Offlane">OFFLANE</button>
+    <button class="filter" data-role="Support">SUPPORT</button>
+    <button class="filter" data-role="Hard Support">HARD SUPPORT</button>
+</div>
